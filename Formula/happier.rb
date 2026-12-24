@@ -36,6 +36,17 @@ class Happier < Formula
     system "xattr", "-drs", "com.apple.quarantine", prefix if OS.mac?
   end
 
+  def caveats
+    <<~EOS
+      If Happier is installed as a background service, run this after every upgrade:
+        happier service install --yes
+
+      Until you do, new sessions fail to start. Running sessions are kept.
+      Do not use `happier service restart` for this: it starts the old version,
+      which Homebrew has removed.
+    EOS
+  end
+
   test do
     system bin/"happier", "--version"
   end
