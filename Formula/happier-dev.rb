@@ -1,7 +1,7 @@
 class HappierDev < Formula
   desc "Mobile and Web client for Claude Code and Codex (dev channel)"
   homepage "https://github.com/happier-dev/happier"
-  version "0.2.29-dev.2"
+  version "0.2.29-dev.3"
 
   conflicts_with "happier",
     because: "both install the `happier` binary"
@@ -11,22 +11,22 @@ class HappierDev < Formula
   on_macos do
     on_arm do
       url "https://github.com/happier-dev/happier/releases/download/cli-v#{version}/happier-v#{version}-darwin-arm64.tar.gz"
-      sha256 "75346e13608f80733a83d10ad9e92e3ab85a8f591e9410c8355c4fc28b97fb2b"
+      sha256 "5b0f2e2d653dee0ef6a573aef4e797ecbcce911346d35575080cafcbe662456b"
     end
     on_intel do
       url "https://github.com/happier-dev/happier/releases/download/cli-v#{version}/happier-v#{version}-darwin-x64.tar.gz"
-      sha256 "7659a1acc5be58f31ca3e04ae8758d5a49e951a7a16cf7f12e53a1e507ab2f0c"
+      sha256 "58a0285fa7f9065cc1f9c73e5fccc4cc5814962e58fb4d7e0c5d2a2beb7bec35"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/happier-dev/happier/releases/download/cli-v#{version}/happier-v#{version}-linux-arm64.tar.gz"
-      sha256 "09ba71847d598c7ea45efd42e48bd7758949c75985bf44395ee3b069d4ad21f0"
+      sha256 "132633a6a310cd6c8ffef040e5e34cc9c1106e18d7e7bdb6e50d7a62689b31f4"
     end
     on_intel do
       url "https://github.com/happier-dev/happier/releases/download/cli-v#{version}/happier-v#{version}-linux-x64.tar.gz"
-      sha256 "2e757d39d573e7a6153238e6f31289288ecb43f66c119417bee783518031a207"
+      sha256 "bc498c3acce4ec243802ef8b743e1974b55feafa656d4062ebb5745b176d8643"
     end
   end
 
